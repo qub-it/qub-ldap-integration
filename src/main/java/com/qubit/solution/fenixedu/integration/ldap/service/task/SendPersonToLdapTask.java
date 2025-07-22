@@ -33,6 +33,7 @@ import org.fenixedu.bennu.scheduler.annotation.Task;
 import com.qubit.solution.fenixedu.integration.ldap.domain.configuration.LdapServerIntegrationConfiguration;
 
 @Task(englishTitle = "Send users to ldap")
+@Deprecated
 public class SendPersonToLdapTask extends CronTask {
 
     @Override
